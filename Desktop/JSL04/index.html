@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="scripts.js"></script>
+  <script src="initialData.js"></script>
+  <title>Kanban Task Management</title>
+</head>
+<body>
+
+  <!-- Sidebar (Desktop Only) -->
+  <nav class="side-bar" id="side-bar-div">
+    <div id="side-logo-div">
+      <img id="logo" src="logo-light.svg" alt="logo" />
+    </div>
+
+    <div class="boards-nav-links-div">
+      <h4 id="headline-sidepanel">ALL BOARDS (1)</h4>
+      <button class="board-btn">Launch Career</button>
+    </div>
+  </nav>
+
+  <!-- Main Layout -->
+  <div id="layout">
+    <header id="header">
+      <div class="header-name-div">
+        <img src="logo-light.svg" alt="logo-mobile" class="logo-mobile" />
+        <h2 class="header-board-name" id="header-board-name">Launch Career</h2>
+      </div>
+    </header>
+
+    <div class="container">
+      <main class="card-column-main">
+        <!-- TODO Column -->
+        <div class="column-div">
+          <div class="column-head-div">
+            <span class="dot" id="todo-dot"></span>
+            <h4 class="columnHeader">TODO (4)</h4>
+          </div>
+          <div class="tasks-container">
+            <div class="task-div">Launch Epic Career 🚀</div>
+            <div class="task-div">Conquer React ⚛️</div>
+            <div class="task-div">Understand Databases ⚙️</div>
+            <div class="task-div">Crush Frameworks 🖼️</div>
+          </div>
+        </div>
+
+        <!-- DOING Column -->
+        <div class="column-div">
+          <div class="column-head-div">
+            <span class="dot" id="doing-dot"></span>
+            <h4 class="columnHeader">DOING (2)</h4>
+          </div>
+          <div class="tasks-container">
+            <div class="task-div">Master JavaScript 💛</div>
+            <div class="task-div">Never Give Up 🏆</div>
+          </div>
+        </div>
+
+        <!-- DONE Column -->
+        <div class="column-div">
+          <div class="column-head-div">
+            <span class="dot" id="done-dot"></span>
+            <h4 class="columnHeader">DONE (2)</h4>
+          </div>
+          <div class="tasks-container">
+            <div class="task-div">Explore ES6 Features 🚀</div>
+            <div class="task-div">Have fun 🥳</div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+</body>
+</html>
